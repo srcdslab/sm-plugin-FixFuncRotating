@@ -11,7 +11,7 @@ public Plugin myinfo =
 	name = "FixFuncRotating",
 	author = "Cloud Strife",
 	description = "Fixes func_rotating`s StartForward and StopAtStartPos inputs",
-	version = "1.0.6",
+	version = "1.0.7",
 	url = ""
 };
 
